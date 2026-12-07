@@ -40,10 +40,11 @@ function ContactFormRound({ onReset }: { onReset: () => void }) {
 				</div>
 				<p className="text-terminal-text mt-2 font-sans font-medium">{t('success')}</p>
 				<button
+					type="button"
 					onClick={onReset}
 					className="text-terminal-comment hover:text-terminal-green decoration-terminal-comment/30 mt-4 font-mono text-xs underline underline-offset-4"
 				>
-					[ Send another message ]
+					[ {t('sendAnother')} ]
 				</button>
 			</div>
 		)

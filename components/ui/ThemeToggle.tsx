@@ -2,10 +2,12 @@
 
 import { useTheme } from '@/components/providers/ThemeProvider'
 import { Moon, Sun } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import { useSyncExternalStore } from 'react'
 import { cn } from '@/lib/utils'
 
 export default function ThemeToggle() {
+	const t = useTranslations('common')
 	const { theme, setTheme } = useTheme()
 	const mounted = useSyncExternalStore(
 		() => () => {},
@@ -22,7 +24,7 @@ export default function ThemeToggle() {
 	return (
 		<button
 			onClick={() => setTheme(isDark ? 'light' : 'dark')}
-			aria-label={isDark ? 'Switch to light mode' : 'Switch to dark mode'}
+			aria-label={isDark ? t('switchToLight') : t('switchToDark')}
 			className={cn(
 				'relative grid h-8 w-8 cursor-pointer place-items-center rounded-md border',
 				'border-terminal-border text-terminal-comment',

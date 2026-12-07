@@ -34,7 +34,7 @@ export default function MobileMenu() {
 			<button
 				type="button"
 				popoverTarget={menuId}
-				aria-label="Toggle menu"
+				aria-label={t('toggleMenu')}
 				className="border-terminal-border text-terminal-comment hover:border-terminal-green hover:text-terminal-green flex h-8 w-8 items-center justify-center rounded border transition-colors"
 			>
 				{isOpen ? <X size={14} /> : <Menu size={14} />}

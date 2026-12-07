@@ -21,16 +21,19 @@ type Shown = {
 	durationMs?: number
 }
 
-function relativeTime(dateStr: string, t: (key: string) => string): string {
+function relativeTime(
+	dateStr: string,
+	t: ReturnType<typeof useTranslations<'spotify'>>
+): string {
 	const diff = Date.now() - new Date(dateStr).getTime()
 	const minutes = Math.floor(diff / 60000)
 	const hours = Math.floor(diff / 3600000)
 	const days = Math.floor(diff / 86400000)
 
 	if (minutes < 1) return t('justNow')
-	if (minutes < 60) return t('minutesAgo').replace('{n}', String(minutes))
-	if (hours < 24) return t('hoursAgo').replace('{n}', String(hours))
-	return t('daysAgo').replace('{n}', String(days))
+	if (minutes < 60) return t('minutesAgo', { n: minutes })
+	if (hours < 24) return t('hoursAgo', { n: hours })
+	return t('daysAgo', { n: days })
 }
 
 /** Smooth the progress bar between the 30-second polls. */
@@ -170,8 +173,8 @@ export default function NowPlaying() {
 			: song.mode === 'repeat'
 				? t('onRepeat')
 				: song.playedAt
-					? t('lastPlayed').replace('{time}', relativeTime(song.playedAt, t))
-					: t('lastPlayed').replace('{time}', '')
+					? t('lastPlayed', { time: relativeTime(song.playedAt, t) })
+					: t('recentlyPlayed')
 
 	const showProgress = song.mode === 'live' && !!song.durationMs
 	const percent = showProgress ? Math.min((progress / song.durationMs!) * 100, 100) : 0

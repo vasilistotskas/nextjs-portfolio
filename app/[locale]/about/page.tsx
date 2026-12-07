@@ -26,7 +26,7 @@ export async function generateMetadata(): Promise<Metadata> {
 	return buildPageMetadata({
 		path: '/about',
 		title: t('title'),
-		description: `${tc('myName')} — ${t('title')}`
+		description: t('metaDescription', { name: tc('myName') })
 	})
 }
 

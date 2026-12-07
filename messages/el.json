@@ -3,7 +3,8 @@
 		"home": "Αρχική",
 		"about": "Σχετικά",
 		"contact": "Επικοινωνία",
-		"projects": "Projects"
+		"projects": "Projects",
+		"toggleMenu": "Εναλλαγή μενού"
 	},
 	"hero": {
 		"name": "Βασίλης Τότσκας",
@@ -13,7 +14,7 @@
 			"projects": "Δες τη δουλειά μου",
 			"contact": "Επικοινωνία"
 		},
-		"metaDescription": "Fullstack developer στην Αθήνα. Αναπτύσσω εφαρμογές για web, desktop και mobile, και στήνω την υποδομή που τις τρέχει."
+		"metaDescription": "Fullstack Developer στην Αθήνα. Αναπτύσσω εφαρμογές για web, desktop και mobile, μαζί με το infrastructure που τις τρέχει."
 	},
 	"stack": {
 		"layers": {
@@ -43,35 +44,35 @@
 		"close": "Κλείσιμο",
 		"placeholder": "Γράψε μια εντολή",
 		"intro": "Γράψε help για να δεις τι μπορεί να κάνει.",
-		"footerHint": "Το Enter εκτελεί. Το πάνω βέλος φέρνει την προηγούμενη εντολή. Το Esc κλείνει.",
-		"role": "Fullstack developer",
+		"footerHint": "Enter για εκτέλεση. Πάνω βέλος για την προηγούμενη εντολή. Esc για κλείσιμο.",
+		"role": "Fullstack Developer",
 		"notFound": "{command}: η εντολή δεν βρέθηκε",
 		"unknownTarget": "Δεν υπάρχει τέτοιος προορισμός.",
 		"sudo": "Άρνηση πρόσβασης.",
 		"opening": "Άνοιγμα {target}",
-		"themeSet": "Το θέμα άλλαξε.",
+		"themeSet": "Το theme άλλαξε.",
 		"langSet": "Η γλώσσα άλλαξε σε {lang}.",
 		"commands": {
 			"help": "όλες οι εντολές",
 			"whoami": "ποιος είμαι",
-			"stack": "τα επίπεδα στα οποία δουλεύω",
+			"stack": "τα layers στα οποία δουλεύω",
 			"projects": "τι έχω φτιάξει",
 			"contact": "πώς να επικοινωνήσεις",
-			"resume": "άνοιγμα βιογραφικού",
-			"theme": "εναλλαγή φωτεινού και σκοτεινού",
+			"resume": "άνοιγμα του CV μου",
+			"theme": "εναλλαγή light / dark theme",
 			"lang": "αλλαγή γλώσσας",
-			"clear": "καθαρισμός"
+			"clear": "καθαρισμός του output"
 		}
 	},
 	"skills": {
 		"title": "Δεξιότητες",
-		"intro": "Ομαδοποιημένες ανά επίπεδο.",
+		"intro": "Ομαδοποιημένες ανά layer.",
 		"legend": "Με έντονα γράμματα όσα χρησιμοποιώ καθημερινά."
 	},
 	"projects": {
 		"title": "Projects",
-		"intro": "Τέσσερα projects, με σειρά ανάλογη με το πόσο μεγάλο μέρος του stack τρέχουν.",
-		"metaDescription": "Καταστήματα σε παραγωγή, μια open source πλατφόρμα e-commerce και αυτό το portfolio: τι έχω φτιάξει και ποια επίπεδα τρέχει το καθένα.",
+		"intro": "Τέσσερα συστήματα, ταξινομημένα ανάλογα με το πόσο μέρος του stack τρέχουν.",
+		"metaDescription": "Καταστήματα σε production, μια open-source e-commerce πλατφόρμα και αυτό το portfolio: τι έχω χτίσει και ποια layers τρέχει το καθένα.",
 		"viewAll": "Δες και τα {count} projects",
 		"previous": "Προηγούμενο project",
 		"next": "Επόμενο project",
@@ -86,19 +87,19 @@
 		"items": {
 			"ekfyseosfyteias": {
 				"name": "Εκ φύσεως Φυτειάς",
-				"description": "Το site μιας κοινωνικής συνεταιριστικής επιχείρησης γυναικών στη Φυτειά Ημαθίας, με μαρμελάδες, γλυκά του κουταλιού και τραχανά. Ακόμα ένας tenant του GrooveShop: δικό του schema, domain και theme, πάνω στο ίδιο API, storefront και cluster με το Webside."
+				"description": "Το site μιας κοινωνικής συνεταιριστικής επιχείρησης γυναικών στη Φυτειά Ημαθίας, με μαρμελάδες, γλυκά του κουταλιού και τραχανά. Ακόμα ένας tenant στο GrooveShop: δικό του schema, domain και theme, πάνω στο ίδιο API, storefront και cluster με το Webside."
 			},
 			"portfolio": {
 				"name": "Αυτό το portfolio",
-				"description": "Next.js, React και Tailwind, σε δύο γλώσσες. Το hero είναι ένας WebGPU shader που σχεδιάζει τον ίδιο χάρτη επιπέδων γύρω από τον οποίο είναι οργανωμένο το υπόλοιπο site."
+				"description": "Next.js, React και Tailwind CSS, σε δύο γλώσσες. Το hero είναι ένας WebGPU shader που σχεδιάζει το ίδιο layer map γύρω από το οποίο είναι οργανωμένο το υπόλοιπο site."
 			},
 			"grooveshop": {
 				"name": "GrooveShop E-commerce",
-				"description": "Multi-tenant e-commerce πλατφόρμα, χτισμένη μέσα σε τέσσερα χρόνια: κάθε κατάστημα έχει το δικό του database schema πίσω από ένα κοινό Django REST API, με Nuxt storefront, NestJS media service και agent gateway σε Go που κάνει κάθε κατάστημα προσβάσιμο σε AI agents μέσω MCP. Promotions, δωροκάρτες, loyalty και B2B τιμές είναι built in."
+				"description": "Multi-tenant e-commerce πλατφόρμα, χτισμένη σε βάθος τεσσάρων χρόνων: κάθε κατάστημα έχει το δικό του database schema πίσω από ένα κοινό Django REST API, με Nuxt storefront, NestJS media service και Go agent gateway που κάνει κάθε store shoppable από AI agents μέσω MCP. Promotions, gift cards, loyalty και B2B pricing είναι built-in."
 			},
 			"webside": {
 				"name": "Webside.gr",
-				"description": "Κατάστημα σε παραγωγή πάνω στο GrooveShop: {orders}+ παραγγελίες και {revenue}+ € έσοδα από τον Μάιο του 2026. Τρέχει κάθε επίπεδο του χάρτη σε self-hosted k3s cluster στη Hetzner, με Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch και Cert-Manager, με παρακολούθηση μέσω Grafana και VictoriaMetrics."
+				"description": "Κατάστημα σε production πάνω στο GrooveShop: {orders}+ παραγγελίες και {revenue}+ € έσοδα από τον Μάιο του 2026. Τρέχει κάθε layer του stack σε self-hosted k3s cluster στη Hetzner με Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch και Cert-Manager, με monitoring μέσω Grafana και VictoriaMetrics."
 			}
 		}
 	},
@@ -114,77 +115,77 @@
 			"revenue": "Έσοδα",
 			"revenueValue": "{value}+ €",
 			"since": "Live από",
-			"note": "Στρογγυλοποιημένα προς τα κάτω, από τη production database. Οι ακυρωμένες παραγγελίες και οι επιστροφές δεν μετράνε."
+			"note": "Στρογγυλοποιημένα προς τα κάτω, από την production database. Οι ακυρωμένες παραγγελίες και οι επιστροφές δεν υπολογίζονται."
 		},
 		"shots": {
 			"home": "Αρχική σελίδα",
 			"product": "Σελίδα προϊόντος",
 			"blog": "Blog",
-			"loyalty": "Πρόγραμμα επιβράβευσης",
-			"gift-cards": "Δωροκάρτες",
-			"mobile": "Αρχική σελίδα σε κινητό",
+			"loyalty": "Loyalty program",
+			"gift-cards": "Gift cards",
+			"mobile": "Αρχική σελίδα σε mobile",
 			"cellar": "Προϊόντα",
 			"about": "Ποιες είμαστε"
 		},
 		"items": {
 			"webside": {
-				"title": "Webside.gr, ένα κατάστημα σε παραγωγή",
-				"summary": "Το Webside είναι ελληνικό κατάστημα με αξεσουάρ κινητών και υπολογιστών που τρέχει πάνω στο GrooveShop, την πλατφόρμα που χτίζω. Γράφω το λογισμικό και λειτουργώ ό,τι βρίσκεται από κάτω, από το Kubernetes cluster μέχρι το release pipeline.",
+				"title": "Webside.gr, ένα κατάστημα σε production",
+				"summary": "Το Webside είναι ελληνικό e-shop με αξεσουάρ κινητών και υπολογιστών που τρέχει πάνω στο GrooveShop, την πλατφόρμα που αναπτύσσω. Γράφω το software και διαχειρίζομαι όλο το infrastructure από κάτω, από το Kubernetes cluster μέχρι το release pipeline.",
 				"stack": "Nuxt · Django · NestJS · Go · PostgreSQL · Redis · Meilisearch · RabbitMQ · Celery · k3s · Argo CD · Longhorn · Cloudflare · Grafana · VictoriaMetrics",
 				"sections": {
 					"store": {
 						"title": "Το κατάστημα",
-						"body": "Το Webside πουλάει αξεσουάρ κινητών και υπολογιστών, με ένα ελληνόφωνο tech blog δίπλα στον κατάλογο. Άρχισε να δέχεται πραγματικές παραγγελίες τον Μάιο του 2026, και ο Σεπτέμβριος και ο Οκτώβριος είναι μέχρι τώρα οι πιο δυνατοί του μήνες."
+						"body": "Το Webside διαθέτει αξεσουάρ κινητών και υπολογιστών, με ένα ελληνόφωνο tech blog δίπλα στον κατάλογο. Ξεκίνησε να δέχεται πραγματικές παραγγελίες τον Μάιο του 2026, με τον Σεπτέμβριο και τον Οκτώβριο να είναι μέχρι τώρα οι πιο δυνατοί του μήνες."
 					},
 					"platform": {
 						"title": "Ένας tenant της πλατφόρμας",
-						"body": "Από τον Αύγουστο του 2026 το Webside είναι ένας tenant της multi-tenant πλατφόρμας GrooveShop: δικό του PostgreSQL schema, domain, theme και credentials, με το ίδιο API, storefront και workers που εξυπηρετούν κάθε άλλο κατάστημα. Τα δεδομένα του μεταφέρθηκαν μαζί του, με το ιστορικό παραγγελιών και τα media."
+						"body": "Από τον Αύγουστο του 2026, το Webside είναι ένας ακόμα tenant στη multi-tenant πλατφόρμα GrooveShop: δικό του PostgreSQL schema, domain, theme και credentials, με το ίδιο API, storefront και workers που εξυπηρετούν κάθε άλλο store. Όλα τα δεδομένα του μεταφέρθηκαν μαζί του, συμπεριλαμβανομένου του ιστορικού παραγγελιών και των media."
 					},
 					"operations": {
 						"title": "Operations",
-						"body": "Όλα τρέχουν σε self-hosted k3s cluster στη Hetzner, που έστησα και λειτουργώ. Το Argo CD κάνει deploy από το Git. Πριν βγει ένα release, ένα pre-sync job ελέγχει ότι τα migrations είναι ασφαλή, κάνει migrate κάθε κατάστημα, κάνει collectstatic και εφαρμόζει τα settings του search index. Μετά, post-sync jobs κάνουν purge την edge cache του Cloudflare και warm-up το storefront.\n\nΤο Longhorn δίνει τα volumes, το Cert-Manager ανανεώνει τα TLS certificates, τα Sealed Secrets κρατούν encrypted τα credentials στο Git, το VictoriaMetrics με το Grafana παρακολουθεί το cluster και ειδοποιεί όταν κάτι ξεφεύγει, ενώ το VictoriaLogs κρατά τα logs."
+						"body": "Όλα τρέχουν σε self-hosted k3s cluster στη Hetzner, το οποίο έχω στήσει και διαχειρίζομαι. Το Argo CD κάνει deploy απευθείας από το Git. Πριν βγει live ένα release, ένα pre-sync job ελέγχει ότι τα migrations είναι ασφαλή, κάνει migrate κάθε tenant, τρέχει collectstatic και εφαρμόζει τα settings του search index. Μετά το deploy, post-sync jobs κάνουν purge την edge cache του Cloudflare και warm-up το storefront.\n\nΤο Longhorn παρέχει τα volumes, το Cert-Manager ανανεώνει τα TLS certificates, τα Sealed Secrets κρατούν τα credentials encrypted στο Git, ενώ το VictoriaMetrics με το Grafana κάνουν monitoring το cluster και στέλνουν alerts όταν κάτι ξεφεύγει, με το VictoriaLogs να συγκεντρώνει τα logs."
 					}
 				}
 			},
 			"ekfyseosfyteias": {
 				"title": "Εκ φύσεως Φυτειάς, το site ενός συνεταιρισμού πάνω στην πλατφόρμα",
-				"summary": "Μια κοινωνική συνεταιριστική επιχείρηση γυναικών στη Φυτειά Ημαθίας φτιάχνει μαρμελάδες, γλυκά του κουταλιού και τραχανά. Αντικατέστησα τα δύο χαλασμένα sites της με ένα πάνω στο GrooveShop: ελληνικό και αγγλικό site με δικό του design, domain και blog, και ένα κατάστημα που μπορεί να ενεργοποιηθεί αργότερα.",
+				"summary": "Μια κοινωνική συνεταιριστική επιχείρηση γυναικών στη Φυτειά Ημαθίας που φτιάχνει μαρμελάδες, γλυκά του κουταλιού και τραχανά. Αντικατέστησα τα δύο προβληματικά sites της με ένα πάνω στο GrooveShop: ελληνικό και αγγλικό site με δικό του design, domain και blog, και ένα e-shop έτοιμο να ενεργοποιηθεί αργότερα.",
 				"stack": "Nuxt · Django · django-tenants · PostgreSQL · Redis · k3s · Argo CD · Cloudflare",
 				"sections": {
 					"site": {
 						"title": "Το site",
-						"body": "Αρχική σελίδα, σελίδα προϊόντων, η ιστορία του συνεταιρισμού, σελίδα για το πρόγραμμα χρηματοδότησής του, blog και σελίδα επικοινωνίας με χάρτη και ωράριο. Δημοσιεύει structured data LocalBusiness με το ωράριο και την τοποθεσία. Δεν υπάρχει ακόμα checkout: ο κατάλογος είναι άδειος και κάθε τρόπος πληρωμής είναι ανενεργός, οπότε το site παρουσιάζει τα προϊόντα και οι παραγγελίες γίνονται ακόμα τηλεφωνικά."
+						"body": "Αρχική σελίδα, σελίδα προϊόντων, η ιστορία του συνεταιρισμού, σελίδα για το πρόγραμμα χρηματοδότησης, blog και σελίδα επικοινωνίας με χάρτη και ωράριο. Δημοσιεύει LocalBusiness structured data με το ωράριο και την τοποθεσία. Δεν υπάρχει ακόμα checkout: ο κατάλογος είναι κενός και κάθε payment method είναι ανενεργό, οπότε το site παρουσιάζει τα προϊόντα και οι παραγγελίες γίνονται τηλεφωνικά."
 					},
 					"platform": {
 						"title": "Ένας ακόμα tenant",
-						"body": "Είναι κατάστημα στη multi-tenant πλατφόρμα, με δικό του PostgreSQL schema, domain και theme, και το ίδιο API, storefront και workers με τα υπόλοιπα. Οι σελίδες του χτίζονται από ένα kit ενοτήτων (media με κείμενο, features grid, gallery, ωράριο, χάρτης) που πρόσθεσα στην πλατφόρμα γι’ αυτό και μπορεί πλέον να χρησιμοποιήσει κάθε άλλο κατάστημα. Η εμφάνιση είναι δική του: παλέτα sage και mint με terracotta accent, σε Commissioner και Vollkorn."
+						"body": "Είναι ένα ακόμα store στη multi-tenant πλατφόρμα, με δικό του PostgreSQL schema, domain και theme, πάνω στο ίδιο API, storefront και workers με τα υπόλοιπα. Οι σελίδες του χτίζονται από ένα kit από sections (media με κείμενο, features grid, gallery, ωράριο, χάρτης) που πρόσθεσα στην πλατφόρμα γι’ αυτό και μπορεί πλέον να χρησιμοποιήσει κάθε άλλο store. Έχει τη δική του εμφάνιση: παλέτα sage και mint με terracotta accent, σε Commissioner και Vollkorn."
 					},
 					"move": {
 						"title": "Η μετάβαση",
-						"body": "Το παλιό site ήταν ένα NuxtHub deployment που επέστρεφε σφάλματα, δίπλα σε ένα παλαιότερο site σε shared hosting που έκανε το ίδιο. Έφερα τα 13 άρθρα του blog από το WordPress μαζί με τις εικόνες τους, τα μετέφρασα στα αγγλικά, ξανάγραψα τις νομικές σελίδες με βάση το τι κάνει πραγματικά το site, και μετέφερα τα πάντα στο δικό του domain.\n\nΚάθε script δεδομένων είναι idempotent και τρέχει σε μία συναλλαγή της βάσης, οπότε μια αποτυχημένη εκτέλεση δεν αλλάζει τίποτα και η επανεκτέλεση είναι ασφαλής."
+						"body": "Το παλιό site ήταν ένα NuxtHub deployment που επέστρεφε errors, δίπλα σε ένα παλαιότερο site σε shared hosting με τα ίδια προβλήματα. Έκανα import τα 13 άρθρα του blog από το WordPress μαζί με τις εικόνες τους, τα μετέφρασα στα αγγλικά, ξανάγραψα τις νομικές σελίδες με βάση το τι κάνει πραγματικά το site, και μετέφερα τα πάντα στο δικό του domain.\n\nΚάθε data script είναι idempotent και τρέχει μέσα σε ένα database transaction, οπότε ένα αποτυχημένο run δεν αλλάζει τίποτα και η επανεκτέλεση είναι απολύτως ασφαλής."
 					}
 				}
 			},
 			"grooveshop": {
 				"title": "GrooveShop, μια multi-tenant e-commerce πλατφόρμα",
-				"summary": "Το GrooveShop είναι η e-commerce πλατφόρμα που χτίζω εδώ και περισσότερα από τέσσερα χρόνια. Μία εγκατάσταση τρέχει πολλά καταστήματα: το καθένα έχει δικό του database schema, domain, theme και credentials πληρωμών και courier, και ενεργοποιεί ή απενεργοποιεί λειτουργίες όπως loyalty, δωροκάρτες ή B2B.",
+				"summary": "Το GrooveShop είναι η e-commerce πλατφόρμα που αναπτύσσω εδώ και περισσότερα από τέσσερα χρόνια. Ένα deployment τρέχει πολλά καταστήματα: το καθένα έχει δικό του database schema, domain, theme και credentials για payments και couriers, και ενεργοποιεί ή απενεργοποιεί features όπως loyalty, gift cards ή B2B.",
 				"stack": "Django · DRF · django-tenants · Channels · Nuxt · NestJS · Go · PostgreSQL · Redis · Meilisearch · RabbitMQ · Celery",
 				"sections": {
 					"platform": {
 						"title": "Μία πλατφόρμα, πολλά stores",
-						"body": "Το host name κάθε request επιλέγει το δικό του PostgreSQL schema του καταστήματος, οπότε τα καταστήματα μοιράζονται κώδικα και υποδομή αλλά ποτέ δεδομένα. Ένα control plane κάνει provisioning, billing και suspend των stores, και κάθε release κάνει migrate όλα τα καταστήματα σε ένα βήμα πριν βγει. Σήμερα τρέχουν πάνω της τέσσερα καταστήματα, ανάμεσά τους και το demo."
+						"body": "Το host name κάθε request επιλέγει το αντίστοιχο PostgreSQL schema του store, οπότε τα καταστήματα μοιράζονται κώδικα και infrastructure αλλά ποτέ δεδομένα. Ένα control plane αναλαμβάνει το provisioning, το billing και το suspend των stores, και κάθε release κάνει migrate όλα τα tenants σε ένα tenant-aware βήμα πριν βγει live. Σήμερα τρέχουν πάνω της τέσσερα καταστήματα, ανάμεσά τους και το demo."
 					},
 					"commerce": {
 						"title": "Commerce, built in",
-						"body": "Rule-based promotion engine, κουπόνια και αυτόματες εκπτώσεις, δωροκάρτες με ledger, loyalty πόντοι με tiers, και πρόγραμμα χονδρικής με έλεγχο ΑΦΜ μέσω VIES και τιμές ανά ομάδα. Πληρωμές μέσω Viva Wallet ή Stripe, ή με αντικαταβολή· αποστολές μέσω ACS και BoxNow. Η αναζήτηση γίνεται με Meilisearch και υποστηρίζει Greeklish, οπότε ένα ελληνικό προϊόν βρίσκεται και με λατινικούς χαρακτήρες, ενώ οι ενημερώσεις παραγγελιών φτάνουν στον browser μέσω WebSockets."
+						"body": "Rule-based promotion engine με κουπόνια και αυτόματες εκπτώσεις, stored-value gift cards με ledger, loyalty points με tiers, και B2B πρόγραμμα με VIES VAT validation και group pricing. Πληρωμές μέσω Viva Wallet, Stripe ή αντικαταβολής· αποστολές μέσω ACS και BoxNow. Η αναζήτηση γίνεται με Meilisearch και Greeklish transliteration, ώστε ένα ελληνικό προϊόν να βρίσκεται και με λατινικούς χαρακτήρες, ενώ τα order updates φτάνουν στον browser μέσω WebSockets."
 					},
 					"agents": {
 						"title": "Shoppable από AI agents",
-						"body": "Ένα gateway σε Go κάνει κάθε κατάστημα χρήσιμο σε AI agents: MCP server με εργαλεία για αναζήτηση, καλάθι, checkout και παρακολούθηση παραγγελιών, endpoints UCP και ACP για agentic checkout, product feeds για Google Merchant, Meta και TikTok, και το backend του chatbot αγορών του ίδιου του storefront."
+						"body": "Ένα Go gateway κάνει κάθε κατάστημα προσβάσιμο σε AI agents: MCP server με commerce tools για αναζήτηση, καλάθι, checkout και order tracking, UCP και ACP endpoints για agentic checkout, product feeds για Google Merchant, Meta και TikTok, καθώς και το backend του shopping chatbot του storefront."
 					},
 					"services": {
 						"title": "Τα services",
-						"body": "Ένα Django REST API κρατάει τη λογική και τα δεδομένα. Το Nuxt storefront κάνει server-side rendering, και το Nitro layer του κάνει validate κάθε request με Zod πριν το προωθήσει στο Django. Ένα NestJS service κάνει resize και serve τις εικόνες, το gateway σε Go εξυπηρετεί τους agents, και ένα docs site καλύπτει τόσο το admin panel όσο και τα internals της πλατφόρμας."
+						"body": "Ένα Django REST API κρατάει το business logic και τα δεδομένα. Το Nuxt storefront κάνει server-side rendering, και το Nitro layer του κάνει validate κάθε request με Zod πριν το κάνει proxy στο Django. Ένα NestJS service κάνει resize και serve τις εικόνες, το Go gateway εξυπηρετεί τους agents, και ένα docs site καλύπτει τόσο το admin panel όσο και τα internals της πλατφόρμας."
 					}
 				}
 			}
@@ -192,60 +193,61 @@
 	},
 	"experience": {
 		"title": "Εμπειρία",
-		"present": "Παρόν",
+		"present": "Σήμερα",
 		"items": {
 			"army": {
 				"role": "Full Stack Engineer (Στρατιωτική θητεία)",
 				"company": "Ελληνικός Στρατός · ΚΕ.Π.Υ.Ε.Σ.",
-				"period": "Αύγ 2026 — Παρόν",
+				"period": "Αύγ 2026 — Σήμερα",
 				"description": "Ανάπτυξη εφαρμογών με FastAPI και Angular πάνω σε Oracle Database, σε Python και TypeScript, με GitLab."
 			},
 			"advisable": {
 				"role": "Web Developer",
 				"company": "Advisable",
-				"period": "Ιαν 2021 — Παρόν",
-				"description": "Εργασία σε σύνθετα web applications, εκσυγχρονισμός stacks και παράδοση projects σε PHP/TypeScript/Python και Nuxt frontends."
+				"period": "Ιαν 2021 — Σήμερα",
+				"description": "Ανάπτυξη σύνθετων web applications, εκσυγχρονισμός stacks και παράδοση client projects σε PHP, TypeScript και Python με Nuxt frontends."
 			},
 			"advisableIntern": {
 				"role": "Web Developer (Internship)",
 				"company": "Advisable",
 				"period": "Ιούλ 2020 — Ιαν 2021",
-				"description": "Ξεκίνησα στην ομάδα ως ασκούμενος, δουλεύοντας σε web applications πελατών με PHP και MySQL."
+				"description": "Ξεκίνησα στην ομάδα ως intern, δουλεύοντας σε client web applications με PHP και MySQL."
 			}
 		}
 	},
 	"about": {
 		"title": "Σχετικά με εμένα",
+		"metaDescription": "Σχετικά με τον {name} — Fullstack Developer στην Αθήνα. Εμπειρία, core tech stack, projects και infrastructure.",
 		"current": "Full Stack Engineer στον <org>Ελληνικό Στρατό</org> (στρατιωτική θητεία) και Web Developer στην <org>Advisable</org>",
-		"intro": "Γεια, είμαι ο Βασίλης, Fullstack Developer με έδρα την Αθήνα. Αναπτύσσω εφαρμογές για web, desktop και mobile, και στήνω την υποδομή που τις τρέχει.",
+		"intro": "Γεια, είμαι ο Βασίλης, Fullstack Developer με έδρα την Αθήνα. Αναπτύσσω εφαρμογές για web, desktop και mobile, μαζί με το infrastructure που τις τρέχει.",
 		"sections": {
 			"work": {
-				"title": "Current Work @ Advisable",
-				"body": "Αυτή τη περίοδο εργάζομαι πάνω σε σύνθετα web applications, προσπαθώντας πάντα να τα εκσυγχρονίζω και να τα κρατάω updated. Έχω δουλέψει σε αυτόνομα Php/Typescript/Python stacks, παραδίδοντας πολύπλοκα projects, συμπεριλαμβανομένων ολοκληρωμένων πλατφορμών με το frontend χτισμένο εξ ολοκλήρου χρησιμοποιώντας σύγχρονες τεχνολογίες (Nuxt)."
+				"title": "Τρέχουσα εργασία @ Advisable",
+				"body": "Αυτή την περίοδο δουλεύω πάνω σε σύνθετα web applications, με έμφαση στον εκσυγχρονισμό των stacks και της αρχιτεκτονικής μας. Έχω επίσης παραδώσει αυτόνομα projects για πελάτες σε PHP, TypeScript και Python stacks, συμπεριλαμβανομένων ολοκληρωμένων πλατφορμών με frontends χτισμένα εξ ολοκλήρου σε Nuxt."
 			},
 			"service": {
 				"title": "Στρατιωτική θητεία @ Ελληνικός Στρατός",
-				"body": "Από τον Αύγουστο του 2026 υπηρετώ ως full stack engineer στο ΚΕ.Π.Υ.Ε.Σ., αναπτύσσοντας εφαρμογές με FastAPI και Angular πάνω σε Oracle Database."
+				"body": "Από τον Αύγουστο του 2026 υπηρετώ ως Full Stack Engineer στο ΚΕ.Π.Υ.Ε.Σ., αναπτύσσοντας εφαρμογές με FastAPI και Angular πάνω σε Oracle Database."
 			},
 			"projects": {
 				"title": "Projects & Infrastructure",
-				"bodyBefore": "Για περισσότερα από 4 χρόνια, παράλληλα με άλλα projects, χτίζω το GrooveShop, μια multi-tenant e-commerce πλατφόρμα: ένα Django API, ένα Nuxt storefront, μια NestJS media service και ένα gateway σε Go που επιτρέπει σε AI agents να ψωνίζουν από αυτήν. Τρέχει σε παραγωγή για το",
+				"bodyBefore": "Εδώ και περισσότερα από 4 χρόνια, παράλληλα με άλλα projects, χτίζω το GrooveShop, μια multi-tenant e-commerce πλατφόρμα: ένα Django API, ένα Nuxt storefront, ένα NestJS media service και ένα Go gateway που επιτρέπει σε AI agents να κάνουν αγορές. Τρέχει σε production για το",
 				"websideLabel": "webside.gr",
-				"bodyAfter": ", σε self-hosted k3s cluster στη Hetzner, με ArgoCD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch και Cert-Manager, και παρακολούθηση με Grafana και VictoriaMetrics."
+				"bodyAfter": ", σε self-hosted k3s cluster στη Hetzner με Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch και Cert-Manager, με monitoring μέσω Grafana και VictoriaMetrics."
 			},
 			"stack": {
 				"title": "Core Tech Stack",
 				"heart": "Nuxt",
-				"frontend": "Vue.js, Nuxt.js, Angular, JavaScript, TypeScript, NestJs, Vite, HTML, CSS",
-				"backend": "Python, Django, FastAPI, Go, PHP",
-				"devops": "Kubernetes (k3s), ArgoCD, Docker, RabbitMQ, Celery, Redis, Postgres, Meilisearch, Grafana, VictoriaMetrics, Hetzner, Cloudflare"
+				"frontend": "Vue.js, Nuxt, Angular, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS",
+				"backend": "Python, Django, FastAPI, Go, NestJS, PHP",
+				"devops": "Kubernetes (k3s), Argo CD, Docker, RabbitMQ, Celery, Redis, PostgreSQL, Meilisearch, Grafana, VictoriaMetrics, VictoriaLogs, Hetzner, Cloudflare"
 			},
 			"ai": {
 				"title": "AI",
-				"body": "Σταθερή χρήση και εξοικείωση με AI coding tools όπως το Claude Code, Kiro και Cursor."
+				"body": "Χρησιμοποιώ από νωρίς και καθημερινά AI coding tools, με κύριο εργαλείο το Claude Code, καθώς και τα Cursor, Windsurf και Kiro."
 			}
 		},
-		"closing": "Με έντονο ενδιαφέρον για clean architecture και οδηγούμενος από περιέργεια, προσπαθώ πάντα να είμαι στο cutting edge όλων των frameworks και εργαλείων που χρησιμοποιώ.",
+		"closing": "Με έντονο ενδιαφέρον για το clean architecture και οδηγό την περιέργεια, φροντίζω να παραμένω πάντα στο cutting edge των frameworks και tools που χρησιμοποιώ.",
 		"highlights": {
 			"title": "Highlights",
 			"experience": "{years}+ χρόνια επαγγελματικής εμπειρίας",
@@ -255,7 +257,7 @@
 		},
 		"education": {
 			"title": "Εκπαίδευση",
-			"degree": "Μηχανικών Πληροφορικής",
+			"degree": "Μηχανικός Πληροφορικής",
 			"school": "Πανεπιστήμιο Δυτικής Μακεδονίας",
 			"year": "2015 — 2024"
 		},
@@ -267,7 +269,7 @@
 		"location": "Αθήνα, Ελλάδα",
 		"spotify": {
 			"title": "Top tracks",
-			"emptyRange": "Δεν υπάρχουν τραγούδια για {range}.",
+			"emptyRange": "Δεν υπάρχουν tracks ({range}).",
 			"emptyRangeAction": "Δοκίμασε {range}.",
 			"range": {
 				"short_term": "4 εβδομάδες",
@@ -275,35 +277,36 @@
 			}
 		},
 		"github": {
-			"title": "Στατιστικά GitHub"
+			"title": "GitHub Stats"
 		}
 	},
 	"contact": {
 		"title": "Επικοινωνία",
 		"description": "Τα μηνύματα φτάνουν στο inbox μου.",
-		"metaDescription": "{name} — Fullstack Developer από την Αθήνα. Επικοινωνήστε για ανάπτυξη εφαρμογών, υποδομές ή συνεργασίες.",
+		"metaDescription": "{name} — Fullstack Developer στην Αθήνα. Επικοινώνησε μαζί μου για ανάπτυξη εφαρμογών, infrastructure ή συνεργασίες.",
 		"info": {
 			"email": "Email",
 			"location": "Τοποθεσία",
-			"social": "Κοινωνικά Δίκτυα"
+			"social": "Social"
 		},
 		"form": {
-			"heading": "Στείλτε Μήνυμα",
+			"heading": "Στείλε μήνυμα",
 			"name": "Όνομα",
 			"namePlaceholder": "Γιάννης Παπαδόπουλος",
 			"email": "Email",
 			"emailPlaceholder": "giannis@example.com",
 			"subject": "Θέμα",
-			"subjectPlaceholder": "Περί τίνος πρόκειται;",
+			"subjectPlaceholder": "Για τι πρόκειται;",
 			"message": "Μήνυμα",
-			"messagePlaceholder": "Πείτε μου για το project σας...",
-			"submit": "Αποστολή",
+			"messagePlaceholder": "Πες μου για το project σου...",
+			"submit": "Αποστολή μηνύματος",
 			"sending": "Αποστολή...",
-			"success": "Το μήνυμα στάλθηκε! Θα επικοινωνήσω μαζί σας σύντομα.",
-			"error": "Κάτι πήγε στραβά. Παρακαλώ δοκιμάστε ξανά.",
+			"success": "Το μήνυμα στάλθηκε! Θα σου απαντήσω σύντομα.",
+			"sendAnother": "Αποστολή νέου μηνύματος",
+			"error": "Κάτι πήγε στραβά. Δοκίμασε ξανά.",
 			"errors": {
 				"name": "Το όνομα πρέπει να έχει τουλάχιστον {min} χαρακτήρες.",
-				"email": "Εισάγετε μια έγκυρη διεύθυνση email.",
+				"email": "Δώσε ένα έγκυρο email.",
 				"subject": "Το θέμα πρέπει να έχει τουλάχιστον {min} χαρακτήρες.",
 				"message": "Το μήνυμα πρέπει να έχει τουλάχιστον {min} χαρακτήρες."
 			}
@@ -317,11 +320,12 @@
 		"nowPlaying": "Παίζει τώρα",
 		"onRepeat": "Στο repeat αυτόν τον μήνα",
 		"lastPlayed": "Τελευταία ακρόαση {time}",
+		"recentlyPlayed": "Ακούστηκε πρόσφατα",
 		"quiet": "Ησυχία στο Spotify αυτή τη στιγμή",
 		"justNow": "μόλις τώρα",
-		"minutesAgo": "πριν {n} λεπτά",
-		"hoursAgo": "πριν {n} ώρες",
-		"daysAgo": "πριν {n} μέρες"
+		"minutesAgo": "{n, plural, one {πριν # λεπτό} other {πριν # λεπτά}}",
+		"hoursAgo": "{n, plural, one {πριν # ώρα} other {πριν # ώρες}}",
+		"daysAgo": "{n, plural, one {πριν # μέρα} other {πριν # μέρες}}"
 	},
 	"github": {
 		"stars": "Stars",
@@ -330,9 +334,9 @@
 		"title": "GitHub"
 	},
 	"notFound": {
-		"title": "404 — Δεν Βρέθηκε",
+		"title": "404 — Δεν βρέθηκε",
 		"message": "Η σελίδα που ψάχνεις δεν υπάρχει.",
-		"back": "Αρχική Σελίδα",
+		"back": "Αρχική σελίδα",
 		"prompt": "cd ~"
 	},
 	"common": {
@@ -340,6 +344,8 @@
 		"myName": "Βασίλης Τότσκας",
 		"myEmail": "vassilistotskas@msn.com",
 		"myUserName": "vasilistotskas",
-		"athensGreece": "Αθήνα, Ελλάδα"
+		"athensGreece": "Αθήνα, Ελλάδα",
+		"switchToLight": "Αλλαγή σε light mode",
+		"switchToDark": "Αλλαγή σε dark mode"
 	}
 }

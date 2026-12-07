@@ -3,7 +3,8 @@
 		"home": "Home",
 		"about": "About",
 		"contact": "Contact",
-		"projects": "Projects"
+		"projects": "Projects",
+		"toggleMenu": "Toggle menu"
 	},
 	"hero": {
 		"name": "Vasilis Totskas",
@@ -13,7 +14,7 @@
 			"projects": "See the work",
 			"contact": "Get in touch"
 		},
-		"metaDescription": "Fullstack developer in Athens, Greece. I develop applications for web, desktop and mobile, and build the infrastructure that runs them."
+		"metaDescription": "Fullstack Developer in Athens, Greece. I build applications for web, desktop, and mobile, along with the infrastructure that runs them."
 	},
 	"stack": {
 		"layers": {
@@ -44,7 +45,7 @@
 		"placeholder": "Type a command",
 		"intro": "Type help to see what this can do.",
 		"footerHint": "Enter runs a command. Arrow up recalls the last one. Esc closes.",
-		"role": "Fullstack developer",
+		"role": "Fullstack Developer",
 		"notFound": "{command}: command not found",
 		"unknownTarget": "No such destination.",
 		"sudo": "Permission denied.",
@@ -90,7 +91,7 @@
 			},
 			"portfolio": {
 				"name": "This portfolio",
-				"description": "Next.js, React and Tailwind, in two languages. The hero is a WebGPU shader drawing the same layer map the rest of the site is organised around."
+				"description": "Next.js, React and Tailwind CSS, in two languages. The hero is a WebGPU shader drawing the same layer map the rest of the site is organised around."
 			},
 			"grooveshop": {
 				"name": "GrooveShop E-commerce",
@@ -98,7 +99,7 @@
 			},
 			"webside": {
 				"name": "Webside.gr",
-				"description": "A production store on GrooveShop: {orders}+ orders and €{revenue}+ in revenue since May 2026. It runs every layer of the map on a self-hosted Hetzner k3s cluster with Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch and Cert-Manager, watched through Grafana and VictoriaMetrics."
+				"description": "A production store on GrooveShop: {orders}+ orders and €{revenue}+ in revenue since May 2026. It runs every layer of the map on a self-hosted Hetzner k3s cluster with Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch and Cert-Manager, monitored with Grafana and VictoriaMetrics."
 			}
 		}
 	},
@@ -204,7 +205,7 @@
 				"role": "Web Developer",
 				"company": "Advisable",
 				"period": "Jan 2021 — Present",
-				"description": "Working on complex web applications, modernizing stacks and delivering projects on standalone PHP, TypeScript and Python stacks and Nuxt frontends."
+				"description": "Working on complex web applications, modernizing existing stacks and delivering client projects across PHP, TypeScript and Python with Nuxt frontends."
 			},
 			"advisableIntern": {
 				"role": "Web Developer (Internship)",
@@ -216,36 +217,37 @@
 	},
 	"about": {
 		"title": "About Me",
+		"metaDescription": "About {name} — Fullstack Developer in Athens, Greece. Experience, core tech stack, projects, and infrastructure.",
 		"current": "Full Stack Engineer at <org>Greek Army</org> (military service) and Web Developer at <org>Advisable</org>",
-		"intro": "Hey there, I'm Vasilis, a Fullstack Developer based in Athens, Greece. I develop applications for web, desktop and mobile, and build the infrastructure that runs them.",
+		"intro": "Hey there, I'm Vasilis, a Fullstack Developer based in Athens, Greece. I build applications for web, desktop, and mobile, along with the infrastructure that runs them.",
 		"sections": {
 			"work": {
 				"title": "Current Work @ Advisable",
-				"body": "I am working on complex web applications, always striving to modernize our stacks. I've also worked on standalone Php/Typescript/Python stacks, delivering complex projects for our clients, including comprehensive platforms frontend built entirely on Nuxt."
+				"body": "I work on complex web applications, focusing on modernizing our stacks and architecture. I've also delivered standalone PHP, TypeScript, and Python projects for clients, including complete platforms with frontends built entirely on Nuxt."
 			},
 			"service": {
 				"title": "Military Service @ Greek Army",
-				"body": "Since August 2026 I have been serving as a full stack engineer at ΚΕ.Π.Υ.Ε.Σ., building applications with FastAPI and Angular on Oracle Database."
+				"body": "Since August 2026 I have been serving as a Full Stack Engineer at ΚΕ.Π.Υ.Ε.Σ., building applications with FastAPI and Angular on Oracle Database."
 			},
 			"projects": {
 				"title": "Projects & Infrastructure",
 				"bodyBefore": "For more than 4 years, alongside other projects, I've been building GrooveShop, a multi-tenant e-commerce platform: a Django API, a Nuxt storefront, a NestJS media service and a Go gateway that lets AI agents shop it. It runs in production for",
 				"websideLabel": "webside.gr",
-				"bodyAfter": ", on a self-hosted Hetzner k3s cluster with ArgoCD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch and Cert-Manager, monitored with Grafana and VictoriaMetrics."
+				"bodyAfter": ", on a self-hosted Hetzner k3s cluster with Argo CD, Longhorn, RabbitMQ, Celery, Redis, Meilisearch and Cert-Manager, monitored with Grafana and VictoriaMetrics."
 			},
 			"stack": {
 				"title": "Core Tech Stack",
 				"heart": "Nuxt",
-				"frontend": "Vue.js, Nuxt.js, Angular, JavaScript, TypeScript, NestJs, Vite, HTML, CSS",
-				"backend": "Python, Django, FastAPI, Go, PHP",
-				"devops": "Kubernetes (k3s), ArgoCD, Docker, RabbitMQ, Celery, Redis, Postgres, Meilisearch, Grafana, VictoriaMetrics, Hetzner, Cloudflare"
+				"frontend": "Vue.js, Nuxt, Angular, TypeScript, JavaScript, Tailwind CSS, Vite, HTML, CSS",
+				"backend": "Python, Django, FastAPI, Go, NestJS, PHP",
+				"devops": "Kubernetes (k3s), Argo CD, Docker, RabbitMQ, Celery, Redis, PostgreSQL, Meilisearch, Grafana, VictoriaMetrics, VictoriaLogs, Hetzner, Cloudflare"
 			},
 			"ai": {
 				"title": "AI",
-				"body": "I've been an early and ongoing user of AI coding tools like Claude Code (Main tool), Cursor, Windsurf, and Kiro."
+				"body": "I've been an early and daily user of AI coding tools, primarily Claude Code, along with Cursor, Windsurf, and Kiro."
 			}
 		},
-		"closing": "With a strong interest in clean architecture and driven by curiosity, I always strive to stay on the edge of all frameworks and tools I'm working with.",
+		"closing": "With a strong interest in clean architecture and driven by curiosity, I always strive to stay on the cutting edge of the frameworks and tools I work with.",
 		"highlights": {
 			"title": "Highlights",
 			"experience": "{years}+ years professional experience",
@@ -300,6 +302,7 @@
 			"submit": "Send Message",
 			"sending": "Sending...",
 			"success": "Message sent! I'll get back to you soon.",
+			"sendAnother": "Send another message",
 			"error": "Something went wrong. Please try again.",
 			"errors": {
 				"name": "Name must be at least {min} characters.",
@@ -317,6 +320,7 @@
 		"nowPlaying": "Now playing",
 		"onRepeat": "On repeat this month",
 		"lastPlayed": "Last played {time}",
+		"recentlyPlayed": "Recently played",
 		"quiet": "Spotify is quiet right now",
 		"justNow": "just now",
 		"minutesAgo": "{n}m ago",
@@ -340,6 +344,8 @@
 		"myName": "Vasilis Totskas",
 		"myEmail": "vassilistotskas@msn.com",
 		"myUserName": "vasilistotskas",
-		"athensGreece": "Athens, Greece"
+		"athensGreece": "Athens, Greece",
+		"switchToLight": "Switch to light mode",
+		"switchToDark": "Switch to dark mode"
 	}
 }
