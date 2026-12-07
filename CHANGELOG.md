@@ -1,3 +1,9 @@
+# [1.54.0](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.53.0...v1.54.0) (2026-12-07)
+
+### Features
+
+* Bump Versions ([3fb6d9f](https://github.com/vasilistotskas/nextjs-portfolio/commit/3fb6d9f27aad210b01cab7880716b42aaabc61fe))
+
 # [1.53.0](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.52.2...v1.53.0) (2026-11-07)
 
 
