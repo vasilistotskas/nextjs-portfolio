@@ -1,3 +1,9 @@
+# [1.55.0](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.54.0...v1.55.0) (2026-12-07)
+
+### Features
+
+* **i18n:** enhance Greek and English locales ([f6b6144](https://github.com/vasilistotskas/nextjs-portfolio/commit/f6b614409dcd7d4098d56d2ddefa4af09c68e4fe))
+
 # [1.54.0](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.53.0...v1.54.0) (2026-12-07)
 
 ### Features
