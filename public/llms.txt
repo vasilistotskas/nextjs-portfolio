@@ -2,7 +2,7 @@
 
 > Personal portfolio of Vasilis Totskas, a fullstack developer based in Athens, Greece. He develops applications for web, desktop and mobile, and builds the infrastructure that runs them.
 
-Working professionally since 2020 at Advisable, where he started as an intern and is a web developer today. Since August 2026 he is also serving his military service as a full stack engineer in the Greek Army (ΚΕ.Π.Υ.Ε.Σ.), working with FastAPI and Angular. He holds a Computer Engineering degree from the University of Western Macedonia and is certified by Google and TestDome. He works in English and Greek, and the site is published in both.
+Working professionally since 2020 at Advisable, where he started as an intern and is a web developer today. Since August 2026 he is also serving his military service as a full stack engineer in the Greek Army (ΚΕ.Π.Υ.Ε.Σ.), working with FastAPI and Angular. He holds a Computer Engineering degree from the University of Western Macedonia and has completed certificate courses from Anthropic and Google. He works in English and Greek, and the site is published in both.
 
 The work groups into four layers. Interface: Vue.js, Nuxt, TypeScript and Tailwind CSS daily, plus JavaScript, React, Next.js, Angular, Vite, HTML and CSS. Services: Python, Django, Django REST, Go and PHP daily, plus FastAPI, NestJS and Node.js. Data: PostgreSQL and Redis daily, plus Meilisearch, RabbitMQ and Celery. Platform: Docker, Kubernetes (k3s), Linux and Git daily, plus ArgoCD, Nginx, Cloudflare, Hetzner, Vercel, Longhorn, Cert-Manager, Sealed Secrets, Grafana, VictoriaMetrics and VictoriaLogs.
 

@@ -72,7 +72,7 @@
 	"projects": {
 		"title": "Projects",
 		"intro": "Τέσσερα συστήματα, ταξινομημένα ανάλογα με το πόσο μέρος του stack τρέχουν.",
-		"metaDescription": "Καταστήματα σε production, μια open-source e-commerce πλατφόρμα και αυτό το portfolio: τι έχω χτίσει και ποια layers τρέχει το καθένα.",
+		"metaDescription": "Καταστήματα σε production, μια source-available e-commerce πλατφόρμα και αυτό το portfolio: τι έχω χτίσει και ποια layers τρέχει το καθένα.",
 		"viewAll": "Δες και τα {count} projects",
 		"previous": "Προηγούμενο project",
 		"next": "Επόμενο project",
@@ -82,7 +82,7 @@
 		"caseStudy": "Case study",
 		"status": {
 			"live": "Live",
-			"oss": "Open source"
+			"sourceAvailable": "Source available"
 		},
 		"items": {
 			"ekfyseosfyteias": {
@@ -253,7 +253,7 @@
 			"experience": "{years}+ χρόνια επαγγελματικής εμπειρίας",
 			"stack": "Fullstack: Nuxt, Python, Vue",
 			"languages": "Αγγλικά & Ελληνικά",
-			"certifications": "Πιστοποιήσεις Google & TestDome"
+			"certifications": "Πιστοποιήσεις Anthropic & Google"
 		},
 		"education": {
 			"title": "Εκπαίδευση",
@@ -263,8 +263,11 @@
 		},
 		"certifications": {
 			"title": "Πιστοποιήσεις",
-			"google": "Grow Greek Tourism Online — Google",
-			"testdome": "Python — TestDome"
+			"buildingWithClaudeApi": "Building with the Claude API — Anthropic",
+			"claudeCodeInAction": "Claude Code in Action — Anthropic",
+			"agentSkills": "Introduction to agent skills — Anthropic",
+			"modelContextProtocol": "Introduction to Model Context Protocol — Anthropic",
+			"google": "Grow Greek Tourism Online — Google"
 		},
 		"location": "Αθήνα, Ελλάδα",
 		"spotify": {

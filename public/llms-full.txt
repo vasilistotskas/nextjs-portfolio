@@ -31,8 +31,11 @@ Outside that role he builds and operates GrooveShop, a multi-tenant e-commerce p
 
 ## Certifications
 
+- Building with the Claude API — Anthropic
+- Claude Code in Action — Anthropic
+- Introduction to agent skills — Anthropic
+- Introduction to Model Context Protocol — Anthropic
 - Grow Greek Tourism Online — Google
-- Python — TestDome
 
 ## Languages
 

@@ -32,7 +32,7 @@ export type Project = {
 	live: string
 	repos: Repo[]
 	docs: string | null
-	status: 'live' | 'oss'
+	status: 'live' | 'sourceAvailable'
 	/** Whether the project has its own page under `/projects/[key]`. */
 	caseStudy: boolean
 	/** Case-study sections, in order; their text is in `caseStudy.items.<key>`. */
@@ -124,7 +124,7 @@ export const projects: readonly Project[] = [
 			}
 		],
 		docs: 'https://docs.grooveshop.space',
-		status: 'oss',
+		status: 'sourceAvailable',
 		caseStudy: true,
 		sections: ['platform', 'commerce', 'agents', 'services'],
 		shots: [

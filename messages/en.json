@@ -72,7 +72,7 @@
 	"projects": {
 		"title": "Projects",
 		"intro": "Four systems, ordered by how much of the stack they run.",
-		"metaDescription": "Production stores, an open-source commerce platform and this portfolio: what I built and the layers each one runs.",
+		"metaDescription": "Production stores, a source-available commerce platform and this portfolio: what I built and the layers each one runs.",
 		"viewAll": "View all {count} projects",
 		"previous": "Previous project",
 		"next": "Next project",
@@ -82,7 +82,7 @@
 		"caseStudy": "Case study",
 		"status": {
 			"live": "Live",
-			"oss": "Open source"
+			"sourceAvailable": "Source available"
 		},
 		"items": {
 			"ekfyseosfyteias": {
@@ -253,7 +253,7 @@
 			"experience": "{years}+ years professional experience",
 			"stack": "Fullstack: Nuxt, Python, Vue",
 			"languages": "English & Greek",
-			"certifications": "Google & TestDome certified"
+			"certifications": "Anthropic & Google certificates"
 		},
 		"education": {
 			"title": "Education",
@@ -263,8 +263,11 @@
 		},
 		"certifications": {
 			"title": "Certifications",
-			"google": "Grow Greek Tourism Online — Google",
-			"testdome": "Python — TestDome"
+			"buildingWithClaudeApi": "Building with the Claude API — Anthropic",
+			"claudeCodeInAction": "Claude Code in Action — Anthropic",
+			"agentSkills": "Introduction to agent skills — Anthropic",
+			"modelContextProtocol": "Introduction to Model Context Protocol — Anthropic",
+			"google": "Grow Greek Tourism Online — Google"
 		},
 		"location": "Athens, Greece",
 		"spotify": {

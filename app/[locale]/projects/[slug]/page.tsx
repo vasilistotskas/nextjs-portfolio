@@ -144,7 +144,7 @@ export default async function CaseStudyPage({
 
 			<header className="mt-6">
 				<p className="text-terminal-green font-mono text-xs">
-					{project.status === 'live' ? tp('status.live') : tp('status.oss')}
+					{tp(`status.${project.status}`)}
 				</p>
 				<h1 className="text-terminal-text mt-2 font-sans text-3xl font-semibold tracking-tight md:text-4xl">
 					{t(`items.${project.key}.title`)}

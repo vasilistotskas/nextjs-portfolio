@@ -21,7 +21,7 @@ function Status({ project }: { project: Project }) {
 				}
 			/>
 			<span className={live ? 'text-terminal-green' : 'text-terminal-muted'}>
-				{live ? t('status.live') : t('status.oss')}
+				{t(`status.${project.status}`)}
 			</span>
 		</div>
 	)

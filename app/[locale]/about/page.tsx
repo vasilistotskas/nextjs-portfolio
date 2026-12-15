@@ -60,6 +60,14 @@ function AboutContent() {
 		}
 	]
 
+	const certifications = [
+		'buildingWithClaudeApi',
+		'claudeCodeInAction',
+		'agentSkills',
+		'modelContextProtocol',
+		'google'
+	] as const
+
 	const stackCategories = [
 		{ label: 'Frontend', value: t('sections.stack.frontend') },
 		{ label: 'Backend', value: t('sections.stack.backend') },
@@ -223,18 +231,14 @@ function AboutContent() {
 									)
 								</span>
 							</div>
-							<div className="flex items-center gap-3">
-								<Award size={14} className="text-terminal-green" />
-								<span className="text-terminal-text font-sans text-sm">
-									{t('certifications.google')}
-								</span>
-							</div>
-							<div className="flex items-center gap-3">
-								<Award size={14} className="text-terminal-green" />
-								<span className="text-terminal-text font-sans text-sm">
-									{t('certifications.testdome')}
-								</span>
-							</div>
+							{certifications.map((certification) => (
+								<div key={certification} className="flex items-center gap-3">
+									<Award size={14} className="text-terminal-green shrink-0" />
+									<span className="text-terminal-text font-sans text-sm">
+										{t(`certifications.${certification}`)}
+									</span>
+								</div>
+							))}
 						</div>
 					</Card>
 
