@@ -1,3 +1,9 @@
+## [1.55.1](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.55.0...v1.55.1) (2026-12-15)
+
+### Bug Fixes
+
+* **content:** correct the GrooveShop licence label and list current certificates ([df091d3](https://github.com/vasilistotskas/nextjs-portfolio/commit/df091d3dda3a73135966bb246b70b6c58a749b29))
+
 # [1.55.0](https://github.com/vasilistotskas/nextjs-portfolio/compare/v1.54.0...v1.55.0) (2026-12-07)
 
 ### Features
